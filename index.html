@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>כדור ברשת | הגרפיקות של המועדון, מנתוני המשחק</title>
+<meta name="description" content="GAME DAY, FINAL ו-MVP בצבעים ובסמל שלכם, מנתוני המשחק. אתם רק מאשרים ומפרסמים. מסלולים ומחירים.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="כדור ברשת | הגרפיקות של המועדון, מנתוני המשחק">
+<meta property="og:description" content="GAME DAY, FINAL ו-MVP בצבעים ובסמל שלכם, מנתוני המשחק. אתם רק מאשרים ומפרסמים. מסלולים ומחירים.">
+<meta property="og:image" content="https://navonn3.github.io/kadur/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#d4480c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap">
+<style>
+html{color-scheme:light}
+body{margin:0}
+img{max-width:100%}
+a{color:inherit}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:#f6f6f7;color:#121214;font-family:'Assistant',system-ui,sans-serif;font-size:16px;line-height:1.45}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:#f6f6f7}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,p,figure{margin:0}
+:focus-visible{outline:2px solid #d4480c;outline-offset:2px}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+
+/* ===== the sales page (shared skeleton) ===== */
+.pg{background:var(--bg);color:var(--t);overflow-x:clip;font-variant-numeric:tabular-nums}
+.in{max-width:760px;margin:0 auto}
+.hero .in{padding-block:26px 30px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800}
+.brand i{font:400 15px 'Secular One';font-style:normal;width:28px;height:28px;display:grid;place-items:center;border-radius:var(--rad-s);background:var(--mk-bg);color:var(--mk-t)}
+.kick{font-weight:800;font-size:13px;letter-spacing:.08em;margin-top:22px;direction:ltr;text-align:right}
+.h1{font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:clamp(34px,9.4vw,60px);line-height:1.04;margin-top:8px;text-wrap:balance}
+.sub{font-size:17px;margin-top:12px;max-width:44ch}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border-radius:var(--rad-s);font-weight:800;font-size:17px;text-decoration:none;margin-top:18px;background:var(--cta-bg);color:var(--cta-t)}
+.cta{border:0;cursor:pointer}
+.cta svg{width:20px;height:20px}
+.trust{font-size:14px;font-weight:700;margin-top:10px}
+.sec .in{padding-block:30px 6px}
+.sec-h{font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:clamp(26px,6.6vw,38px);line-height:1.08;text-wrap:balance}
+.sec-s{color:var(--m);margin-top:6px;max-width:52ch}
+.ex-list{margin-top:16px}
+.ex-list img{display:block;width:100%;object-fit:cover;border-radius:var(--rad-s);background:var(--alt)}
+.ex-list figcaption{margin-top:6px;font-size:14px;color:var(--m)}
+.ex-list figcaption b{color:var(--t);font-weight:800;direction:ltr;unicode-bidi:isolate}
+.more{margin-top:16px;font-weight:700;font-size:15px}
+.more span{color:var(--m);font-weight:600}
+
+/* the plans x perks grid */
+.cmp{margin:18px -8px 0;--cols:minmax(0,1.7fr) repeat(3,minmax(0,1fr))}
+.cmp-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:grid;grid-template-columns:var(--cols);background:var(--bg)}
+.th{border:0;padding:10px 4px 9px;text-align:center;color:var(--ton);background:repeating-linear-gradient(118deg,rgba(0,0,0,.09) 0 10px,transparent 10px 26px),var(--tk);min-width:0}
+.th b{display:block;font-weight:800;font-size:15px;line-height:1.1}
+.th strong{display:block;font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:var(--price);line-height:1;margin-top:5px;white-space:nowrap}
+.th small{display:block;font-size:12px;font-weight:700;opacity:.92;margin-top:2px}
+.th-lab{background:none;color:var(--m);font-size:13px;font-weight:700;text-align:start;align-self:end;padding:8px}
+.k1{--tk:var(--t1)}.k2{--tk:var(--t2)}.k3{--tk:var(--t3)}
+.grp-h{width:100%;border:0;background:none;display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:20px 8px 8px;text-align:start;font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:21px}
+.grp-h small{font:700 20px 'Assistant',system-ui,sans-serif;color:var(--m)}
+.grp[data-shut] .rows{display:none}
+.row{display:grid;grid-template-columns:var(--cols);align-items:center;min-height:46px}
+.row:nth-child(odd){background:var(--alt)}
+.lab{padding:9px 8px;font-size:14.5px;font-weight:600;line-height:1.25;min-width:0}
+.soon{font-style:normal;font-size:11.5px;font-weight:800;color:var(--tsoon);white-space:nowrap;margin-inline-start:4px}
+.c{text-align:center;padding:6px 3px;min-width:0;color:var(--tk)}
+.ck{width:20px;height:20px;display:inline-block;vertical-align:middle}
+.no{color:var(--m);opacity:.55;font-weight:800}
+.val{font-size:13px;font-weight:800;line-height:1.15;display:inline-block}
+.val s{color:var(--m);font-weight:600}
+.swap{display:none}
+@media (max-width:520px){.about{grid-template-columns:88px 1fr}}
+@media (max-width:719px){
+}
+.offer{margin-top:4px;padding:22px 16px 24px;border-radius:var(--rad);background:var(--of-bg);color:var(--of-t)}
+.offer .tag{font-weight:800;font-size:13px;letter-spacing:.04em}
+.offer h3{font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:clamp(28px,7.4vw,40px);line-height:1.05;margin-top:4px}
+.offer .pr{font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:26px;margin-top:10px}
+.offer .pr s{opacity:.6;font-size:.8em}
+.offer ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.offer li{display:grid;grid-template-columns:20px 1fr;gap:8px;font-size:15.5px}
+.offer li svg{width:18px;height:18px;margin-top:3px}
+.offer .till{margin-top:14px;font-weight:800}
+.sec-h2{margin-top:30px}
+.all-h{font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:21px;margin-top:24px}
+.all{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 12px}
+.all li{display:grid;grid-template-columns:18px 1fr;gap:6px;font-size:14.5px;font-weight:600;line-height:1.25;color:var(--t)}
+.all .ck{width:17px;height:17px;margin-top:1px;color:var(--t2)}
+.ph{margin-top:12px;padding:10px 12px;border-radius:var(--rad-s);background:repeating-linear-gradient(118deg,rgba(128,128,128,.26) 0 8px,rgba(128,128,128,.12) 8px 16px);font-size:14px;font-weight:700}
+.about{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:start;margin-top:14px}
+.about .ph{margin-top:0}
+.about-ph{aspect-ratio:1;border-radius:var(--rad-s);background:var(--alt);display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;color:var(--m);padding:6px}
+.about-img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--rad-s);display:block}
+.about-t{font-size:15.5px;line-height:1.5}
+.h2nd{font-family:var(--fd),'Assistant',system-ui,sans-serif;font-weight:var(--fdw);font-size:clamp(20px,5.6vw,30px);line-height:1.15;margin-top:10px;text-wrap:balance}
+.h1 em{font-style:normal}
+.grp-n{margin:0;padding:10px 8px 2px;font-size:13.5px;color:var(--m);line-height:1.4}
+.faq{margin-top:26px;display:grid;gap:4px}
+.faq div{background:var(--alt);padding:12px 14px;border-radius:var(--rad-s)}
+.faq b{display:block;font-weight:800}
+.faq span{color:var(--m);font-size:15px}
+.end .in{padding-block:34px 30px}
+.ct{display:grid;gap:6px;margin:16px 0 0;width:100%;max-width:440px;margin-inline-end:auto}
+.ct label{font-weight:800;font-size:15px;margin-top:6px}
+.ct label small{font-weight:600;font-size:13px;color:var(--m);margin-inline-start:4px}
+.ct input{font:inherit;font-size:16px;color:var(--t);background:var(--s);border:0;border-radius:var(--rad-s);min-height:50px;padding:0 14px;width:100%}
+.ct input:focus-visible{outline:2px solid var(--t2);outline-offset:2px}
+.ct-hint{font-size:14px;font-weight:700;color:var(--t2);min-height:0}
+.ct .cta{justify-content:center;margin-top:12px}
+.ct .mail{justify-self:center;margin-top:10px;color:var(--t);font-weight:700;font-size:15px}
+.end p{color:var(--m);margin-top:6px}
+.foot{font-size:12px;color:var(--m);margin-top:22px}
+
+/* ===== direction A «גופייה»: the /try look. Light ground, an orange striped field, rounded white surfaces ===== */
+.pg[data-dir=a]{--bg:#f6f6f7;--s:#fff;--alt:#ececf0;--t:#121214;--m:#5c5c66;--t1:#0f766e;--t2:#d4480c;--t3:#3b2a8c;--ton:#fff;--tsoon:#d4480c;
+  --fd:'Secular One';--fdw:400;--price:23px;--rad:22px;--rad-s:10px;--cta-bg:#121214;--cta-t:#fff;--mk-bg:#fff;--mk-t:#d4480c;--of-bg:repeating-linear-gradient(118deg,rgba(255,255,255,.05) 0 22px,transparent 22px 64px),#121214;--of-t:#fff}
+.pg[data-dir=a] .hero{background:repeating-linear-gradient(118deg,rgba(0,0,0,.08) 0 22px,transparent 22px 64px),#d4480c;color:#fff;border-radius:0 0 26px 26px}
+.pg[data-dir=a] .hero .cta{background:#fff;color:#121214}
+.pg[data-dir=a] .fan{display:flex;justify-content:center;margin-top:26px;padding-bottom:6px}
+.pg[data-dir=a] .fan img{width:37%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.pg[data-dir=a] .fan img:nth-child(1){transform:rotate(5deg) translateY(12px);margin-inline-end:-7%}
+.pg[data-dir=a] .fan img:nth-child(2){position:relative;z-index:1}
+.pg[data-dir=a] .fan img:nth-child(3){transform:rotate(-5deg) translateY(12px);margin-inline-start:-7%}
+.pg[data-dir=a] .ex-list{columns:3;column-gap:6px}
+.pg[data-dir=a] .ex-list img{border-radius:8px}
+.pg[data-dir=a] .ex-list figcaption{font-size:11.5px;margin-top:3px;line-height:1.2}
+.pg[data-dir=a] .ex-list figcaption span{display:none}
+@media (min-width:600px){.pg[data-dir=a] .ex-list{columns:4;column-gap:8px}}
+.pg[data-dir=a] .ex-list figure{display:inline-block;width:100%;break-inside:avoid;margin-bottom:8px}
+.pg[data-dir=a] .cmp-head{border-radius:14px 14px 0 0;overflow:hidden}
+.pg[data-dir=a] .offer .pr b{color:#ff9a62}
+
+  --fd:'Karantina';--fdw:700;--price:34px;--rad:4px;--rad-s:3px;--cta-bg:#ffb224;--cta-t:#14110a;--mk-bg:#ffb224;--mk-t:#14110a;--of-bg:repeating-linear-gradient(118deg,rgba(0,0,0,.1) 0 12px,transparent 12px 30px),#ffb224;--of-t:#14110a;
+  background:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1.6px) 0 0/9px 9px,#0d1014}
+
+  --fd:'Secular One';--fdw:400;--price:26px;--rad:0px;--rad-s:0px;--cta-bg:#0b0b0c;--cta-t:#ffd60a;--mk-bg:#0b0b0c;--mk-t:#ffd60a;--of-bg:radial-gradient(rgba(0,0,0,.16) 1.4px,transparent 1.9px) 0 0/8px 8px,#ffd60a;--of-t:#0b0b0c}
+
+</style>
+</head>
+<body>
+<div class="pg" data-dir="a"><header class="hero gut"><div class="in"><div class="brand"><i>כ</i>כדור ברשת</div><p class="kick">GAME DAY | FINAL | MVP</p><h1 class="h1">הבאזר נשמע. הלפטופ נשאר בתיק.</h1><p class="h2nd">עד שהאולם מתרוקן, הפוסטים כבר עלו.</p><p class="sub">הגרפיקות של המועדון, מנתוני המשחק, בצבעים ובסמל שלכם. אתם רק מאשרים ומפרסמים.</p><button type="button" class="cta" data-go="ct"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"></path></svg>כתבו לי בוואטסאפ</button><p class="trust">חודש ראשון חינם | בלי התחייבות</p><div class="fan"><img src="img/hgd.webp" alt="GAME DAY של הפועל חיפה"><img src="img/ofinal.webp" alt="FINAL של מ.כ עוטף דרום"><img src="img/nmvp.webp" alt="מצטיין המשחק של עירוני נהריה"></div></div></header><section class="sec gut"><div class="in"><h2 class="sec-h">ככה זה נראה</h2><p class="sec-s">גרפיקות שיצאו מהמערכת, מבוססות על נתוני משחק אמיתיים.</p><div class="ex-list"><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v01.webp" alt="GAME DAY"><figcaption><b>GAME DAY</b><span> | שעה ויריבה, בסטורי</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:4/5" src="img/v07.webp" alt="MVP"><figcaption><b>MVP</b><span> | המצטיין, עם המספרים שלו</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v06.webp" alt="TOP SCORERS"><figcaption><b>TOP SCORERS</b><span> | חמשת הקלעים של המשחק</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:4/5" src="img/v11.webp" alt="HAPPY BIRTHDAY"><figcaption><b>HAPPY BIRTHDAY</b><span> | יום הולדת לשחקן</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v04.webp" alt="FINAL"><figcaption><b>FINAL</b><span> | התוצאה, דקות אחרי הבאזר</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:4/5" src="img/v09.webp" alt="MVP"><figcaption><b>MVP</b><span> | אותו סוג, מראה אחר</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v12.webp" alt="STARTING FIVE"><figcaption><b>STARTING FIVE</b><span> | החמישייה הפותחת</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v10.webp" alt="MVP"><figcaption><b>MVP</b><span> | נקודות, אסיסטים ושלשות</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v03.webp" alt="GAME DAY"><figcaption><b>GAME DAY</b><span> | בצבעים של המועדון</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v08.webp" alt="SEASON"><figcaption><b>SEASON</b><span> | כרטיס שחקן עם ממוצעי העונה</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:9/16" src="img/v13.webp" alt="THIS WEEK"><figcaption><b>THIS WEEK</b><span> | כל משחקי המועדון בשבוע</span></figcaption></figure><figure><img loading="lazy" style="aspect-ratio:4/5" src="img/v05.webp" alt="FINAL"><figcaption><b>FINAL</b><span> | תוצאה לפיד</span></figcaption></figure></div><p class="more">ויש עוד סוגי גרפיקות: <span>חתימה חדשה | טבלת הליגה | מובילי הליגה | ציטוט | גרפיקה מונפשת</span></p></div></section><section class="sec gut"><div class="in"><div class="offer"><p class="tag">הטבת השקה | למצטרפים עד 31.1.2027</p><h3>חבילת העלייה לאוויר</h3><p class="pr"><s>600 עד 1,500 ₪</s> <b>חינם בהשקה</b></p><ul><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>עיצוב המועדון נכנס למערכת, או עיצוב חדש ומותאם לכם מתוך המאגר</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>התאמת העיצובים לצבעים ולסמל של כל קבוצה, כולל עדכון עונתי</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>הזנת הסגלים ולוח המשחקים המלא באפליקציה</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>צילומי המדיה דיי: זיהוי פנים ושיוך לכל שחקן</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>חיבור האינסטגרם והפייסבוק, וליווי צמוד</span></li></ul><p class="till">לכל הקבוצות במסלול שבחרתם. מסלול של 20 קבוצות? הקמה ל-20 קבוצות. למצטרפים עד 31.1.2027.</p></div><h2 class="sec-h sec-h2">מסלולים ומחירים</h2><p class="sec-s">רק מה שמבדיל בין המסלולים. מחליפים מסלול מתי שרוצים.</p><div class="cmp" id="cmp" data-mode="a" data-sel="2" data-shift="0"><div class="cmp-head"><div class="th-lab">מה מקבלים</div><button type="button" class="th k1" data-t="1" aria-pressed="false"><b>קבוצה</b><strong>200 ₪</strong><small>לחודש</small></button><button type="button" class="th k2" data-t="2" aria-pressed="true"><b>מועדון קטן</b><strong>400 ₪</strong><small>לחודש</small></button><button type="button" class="th k3" data-t="3" aria-pressed="false"><b>מועדון מלא</b><strong>700 ₪</strong><small>לחודש</small></button></div><section class="grp"><button type="button" class="grp-h" data-g="0" aria-expanded="true"><span>המסלול</span><small aria-hidden="true">–</small></button><div class="rows"><div class="row"><div class="lab">מתאים ל</div><div class="c k1"><span class="val">קבוצה אחת</span></div><div class="c k2"><span class="val">מועדון עם קבוצות נוער ונשים</span></div><div class="c k3"><span class="val">מועדון גדול</span></div></div><div class="row"><div class="lab">קבוצות בחשבון</div><div class="c k1"><span class="val">1</span></div><div class="c k2"><span class="val">עד 5</span></div><div class="c k3"><span class="val">עד 20</span></div></div><div class="row"><div class="lab">משתמשים</div><div class="c k1"><span class="val">2</span></div><div class="c k2"><span class="val">5</span></div><div class="c k3"><span class="val">ללא הגבלה</span></div></div><div class="row"><div class="lab">קישור יומן להורים, לכל קבוצה</div><div class="c k1"><span class="no" aria-label="לא כלול">–</span></div><div class="c k2"><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg></div><div class="c k3"><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg></div></div><div class="row"><div class="lab">חבילת העלייה לאוויר <em class="soon">למצטרפים עד 31.1.2027</em></div><div class="c k1"><span class="val"><s>600 ₪</s><br>חינם</span></div><div class="c k2"><span class="val"><s>900 ₪</s><br>חינם</span></div><div class="c k3"><span class="val"><s>1,500 ₪</s><br>חינם</span></div></div></div></section><section class="grp"><button type="button" class="grp-h" data-g="1" aria-expanded="true"><span>גרפיקות</span><small aria-hidden="true">–</small></button><div class="rows"><div class="row"><div class="lab">עיצובים בצבעים ובסמל שלכם</div><div class="c k1"><span class="val">15</span></div><div class="c k2"><span class="val">כ-100</span></div><div class="c k3"><span class="val">כ-100</span></div></div><div class="row"><div class="lab">לוח משחקים</div><div class="c k1"><span class="val">חודשי</span></div><div class="c k2"><span class="val">שבועי ומחזור</span></div><div class="c k3"><span class="val">שבועי ומחזור</span></div></div><div class="row"><div class="lab">עורך מתקדם וגרפיקה מונפשת</div><div class="c k1"><span class="no" aria-label="לא כלול">–</span></div><div class="c k2"><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg></div><div class="c k3"><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg></div></div></div></section><section class="grp"><button type="button" class="grp-h" data-g="2" aria-expanded="true"><span>עוזר ה-AI שלכם</span><small aria-hidden="true">–</small></button><div class="rows"><div class="row"><div class="lab">סוכן AI שמכין לכם גרפיקות</div><div class="c k1"><span class="no" aria-label="לא כלול">–</span></div><div class="c k2"><span class="no" aria-label="לא כלול">–</span></div><div class="c k3"><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg></div></div><div class="row"><div class="lab">ליווי אישי VIP</div><div class="c k1"><span class="no" aria-label="לא כלול">–</span></div><div class="c k2"><span class="no" aria-label="לא כלול">–</span></div><div class="c k3"><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg></div></div><p class="grp-n">מבקשים גרפיקה במילים, מתוך הצ׳אט שלכם. היום זה עובד למנויי Claude בתשלום, וב-ChatGPT בחשבונות Business ומעלה (חיבור MCP). נרחיב כשהחיבור ל-ChatGPT יהיה רשמי.</p></div></section></div><h3 class="all-h">ובכל מסלול</h3><ul class="all"><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>FINAL ו-MVP אחרי כל משחק</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>GAME DAY לפני כל משחק</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>אוטומציה לפי חוקים שקבעתם</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>פרסום ישיר לאינסטגרם</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>זיהוי פנים ותיוג שחקנים</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>גזירת השחקן מהרקע</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>פיד, ריבוע וסטורי</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>כרטיס שחקן וסטטיסטיקה</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>יום הולדת וחתימה חדשה</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>לוגו הספונסר בכל גרפיקה</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>עורך פשוט בטלפון</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>תמונות מהטלפון ומ-Drive</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>כיתובים מוכנים לכל פוסט</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>אישור בלחיצה</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>המשחקים ביומן שלכם</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>עוזר בצ׳אט</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>הודעת בוקר והתראות</span></li><li><svg class="ck" viewBox="0 0 20 20" aria-label="כלול"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"></path></svg><span>תמיכה בוואטסאפ</span></li></ul><div class="faq"><div><b>יש לנו מעצב. למה צריך את זה?</b><span>המעצב נשאר לדברים הגדולים. התוצאה והמצטיין יוצאים לבד, גם בעשר בלילה.</span></div><div><b>זה עובד גם לנוער?</b><span>כן. במסלולי המועדון כל הקבוצות מנוהלות מאותו חשבון, באותו קו עיצובי.</span></div><div><b>איך מבטלים?</b><span>הודעה אחת. אין התחייבות ואין דמי ביטול.</span></div><div><b>מאיפה המספרים?</b><span>הנתונים מגיעים באופן אוטומטי אחרי כל משחק. אתם לא מקלידים כלום.</span></div></div></div></section><section class="sec gut"><div class="in"><h2 class="sec-h">אודות</h2><div class="about"><img class="about-img" src="img/me.webp" alt="מתן נבון"><p class="about-t">אני מתן נבון, ובדרך כלל אתם מכירים אותי בתור השדר הראשי של איגוד הכדורסל: מאז 2018, למעלה מ-500 שידורים. לצד המיקרופון עבדתי גם בצד שלכם: עורך תוכן <span style="white-space:nowrap">ב-ONE</span>, מנהל ועורך אתר מנהלת הליגה, ומוביל סיקורי הנבחרות באתר האיגוד. אחרי שנים מול הליגה, האיגוד והקבוצות, אני יודע בדיוק מה מנהל מדיה צריך כשהבאזר נשמע. אז בניתי את «כדור ברשת», הכלי שעושה את זה בשבילכם.</p></div></div></section><section class="end gut"><div class="in"><h2 class="sec-h">רוצים לראות את המועדון שלכם בפנים?</h2><p>שולחים הודעה, ותוך יום עבודה מקבלים את הגרפיקות של המשחק האחרון שלכם.</p><form class="ct" id="ct" novalidate=""><label for="ct-club">שם המועדון</label><input id="ct-club" type="text" autocomplete="organization" aria-describedby="ct-hint"><p class="ct-hint" id="ct-hint" aria-live="polite"></p><label for="ct-name">השם שלך <small>לא חובה</small></label><input id="ct-name" type="text" autocomplete="name"><button type="submit" class="cta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"></path></svg>כתבו לי בוואטסאפ</button><a class="mail" href="mailto:navonn3@gmail.com?subject=%D7%9B%D7%93%D7%95%D7%A8%20%D7%91%D7%A8%D7%A9%D7%AA">או במייל</a></form><p class="foot">הגרפיקות להמחשה. כדור ברשת לא קשור רשמית למועדונים שמופיעים בהן.</p></div></section></div>
+<script>
+const WA_NUM='972545221461';
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.grp-h');if(!b)return;
+  const s=b.parentElement,shut=!s.hasAttribute('data-shut');
+  s.toggleAttribute('data-shut',shut);b.setAttribute('aria-expanded',!shut);b.lastChild.textContent=shut?'+':'–';
+});
+
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');if(!g)return;
+  const f=document.getElementById('ct'),c=document.getElementById('ct-club');if(!f)return;
+  f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>c.focus({preventScroll:true}),450);
+});
+document.addEventListener('input',e=>{if(e.target.id==='ct-club')document.getElementById('ct-hint').textContent=''});
+document.addEventListener('submit',e=>{
+  if(e.target.id!=='ct')return;e.preventDefault();
+  const c=document.getElementById('ct-club'),club=c.value.trim(),name=document.getElementById('ct-name').value.trim();
+  if(!club){document.getElementById('ct-hint').textContent='רק שם המועדון, ואפשר לשלוח';c.focus();return}
+  const msg='היי מתן, אני '+(name?name+' ':'')+'מ'+club+', אשמח לשמוע על כדור ברשת';
+  const url='https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(msg);
+  const w=window.open(url,'_blank','noopener');if(!w)location.href=url;
+});
+</script>
+</body>
+</html>
