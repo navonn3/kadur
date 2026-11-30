@@ -1,0 +1,848 @@
+[
+ {
+  "id": "collector_card__r_action1@story",
+  "design": "collector_card",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/collector_card__r_action1-story.webp",
+  "real": true,
+  "note": "real game 1926308: א.ס. אשקלון/קרית גת vs מכבי עירוני weSure רעננה, 2026-10-23, 84-96 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "cover_square__v1@story",
+  "design": "cover_square",
+  "type": "כריכה לסרטון",
+  "format": "9:16",
+  "file": "img/ex/cover_square__v1-story.webp",
+  "real": false,
+  "note": "real game 1926343: הפועל שובל הר אדיר חיפה vs עירוני נהריה, 2026-11-18, 80-98 (stats / roster / photos from the DB); title 'שלשה מהפינה' invented: he made 0 threes in this game"
+ },
+ {
+  "id": "duotone_poster__p_studio1@story",
+  "design": "duotone_poster",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/duotone_poster__p_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926317: מכבי קרית מוצקין vs מכבי מנדל פ\"ת, 2026-10-30, 99-90 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "duotone_poster__r_action1@portrait",
+  "design": "duotone_poster",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/duotone_poster__r_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926326: הפועל חבל מודיעין vs עירוני נהריה, 2026-11-10, 69-78 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "fable_billing__r_action1@portrait",
+  "design": "fable_billing",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/fable_billing__r_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926316: הפועל חבל מודיעין vs א.ס. אשקלון/קרית גת, 2026-10-30, 79-75 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "fable_billing__r_action1@story",
+  "design": "fable_billing",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/fable_billing__r_action1-story.webp",
+  "real": true,
+  "note": "real game 1926316: הפועל חבל מודיעין vs א.ס. אשקלון/קרית גת, 2026-10-30, 79-75 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "fable_name_rail__g_studio1@story",
+  "design": "fable_name_rail",
+  "type": "GAMEDAY",
+  "format": "9:16",
+  "file": "img/ex/fable_name_rail__g_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926380: הפועל מגדל העמק/יזרעאל vs מכבי עירוני weSure רעננה, 2026-12-18 (real fixture)"
+ },
+ {
+  "id": "fable_name_rail__p_studio1@portrait",
+  "design": "fable_name_rail",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/fable_name_rail__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926329: אליצור יבנה vs מ.כ עוטף דרום, 2026-11-10, 81-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "fable_name_rail__p_studio1@story",
+  "design": "fable_name_rail",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/fable_name_rail__p_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926329: אליצור יבנה vs מ.כ עוטף דרום, 2026-11-10, 81-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "fable_split_face__b_studio1@story",
+  "design": "fable_split_face",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/fable_split_face__b_studio1-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-04-10"
+ },
+ {
+  "id": "fable_split_face__r_action1@story",
+  "design": "fable_split_face",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/fable_split_face__r_action1-story.webp",
+  "real": true,
+  "note": "real game 1926315: עירוני אשקלון vs עירוני נהריה, 2026-10-30, 109-104 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "halftone_word__g_studio1@story",
+  "design": "halftone_word",
+  "type": "GAMEDAY",
+  "format": "9:16",
+  "file": "img/ex/halftone_word__g_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926382: מכבי רחובות vs מ.כ עוטף דרום, 2026-12-22 (real fixture)"
+ },
+ {
+  "id": "heritage__r_auto1@portrait",
+  "design": "heritage",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/heritage__r_auto1-portrait.webp",
+  "real": true,
+  "note": "real game 1926343: הפועל שובל הר אדיר חיפה vs עירוני נהריה, 2026-11-18, 80-98 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "heritage__r_auto1@story",
+  "design": "heritage",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/heritage__r_auto1-story.webp",
+  "real": true,
+  "note": "real game 1926343: הפועל שובל הר אדיר חיפה vs עירוני נהריה, 2026-11-18, 80-98 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "kit_final__r_auto2@portrait",
+  "design": "kit_final",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/kit_final__r_auto2-portrait.webp",
+  "real": true,
+  "note": "real game 1926315: עירוני אשקלון vs עירוני נהריה, 2026-10-30, 109-104 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "kit_final__r_auto2@story",
+  "design": "kit_final",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/kit_final__r_auto2-story.webp",
+  "real": true,
+  "note": "real game 1926315: עירוני אשקלון vs עירוני נהריה, 2026-10-30, 109-104 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "kit_final__ui@story",
+  "design": "kit_final",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/kit_final__ui-story.webp",
+  "real": true,
+  "note": "real game 1926311: מכבי מנדל פ\"ת vs א.ס רמה\"ש ירק השדה, 2026-10-23, 91-79 (stats / roster / photos from the DB); mega case came through the UI, re-drawn locally with the same game/type/account side"
+ },
+ {
+  "id": "kit_next_game__g_studio1@story",
+  "design": "kit_next_game",
+  "type": "GAMEDAY",
+  "format": "9:16",
+  "file": "img/ex/kit_next_game__g_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926345: עירוני אשקלון vs מכבי מנדל פ\"ת, 2026-11-20 (real fixture)"
+ },
+ {
+  "id": "kit_next_game__g_studio2@portrait",
+  "design": "kit_next_game",
+  "type": "GAMEDAY",
+  "format": "4:5",
+  "file": "img/ex/kit_next_game__g_studio2-portrait.webp",
+  "real": true,
+  "note": "real game 1926362: מ.כ עוטף דרום vs הפועל שובל הר אדיר חיפה, 2026-12-08 (real fixture)"
+ },
+ {
+  "id": "kit_next_game__g_studio2@square",
+  "design": "kit_next_game",
+  "type": "GAMEDAY",
+  "format": "1:1",
+  "file": "img/ex/kit_next_game__g_studio2-square.webp",
+  "real": true,
+  "note": "real game 1926362: מ.כ עוטף דרום vs הפועל שובל הר אדיר חיפה, 2026-12-08 (real fixture)"
+ },
+ {
+  "id": "letters_photo__g_studio1@square",
+  "design": "letters_photo",
+  "type": "GAMEDAY",
+  "format": "1:1",
+  "file": "img/ex/letters_photo__g_studio1-square.webp",
+  "real": true,
+  "note": "real game 1926364: הפועל מגדל העמק/יזרעאל vs אליצור יבנה, 2026-12-08 (real fixture)"
+ },
+ {
+  "id": "loved_ball__p_studio1@portrait",
+  "design": "loved_ball",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_ball__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926312: הפועל מגדל העמק/יזרעאל vs מכבי רחובות, 2026-10-28, 71-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_banner__b_studio2@story",
+  "design": "loved_banner",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/loved_banner__b_studio2-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-06-03"
+ },
+ {
+  "id": "loved_bday_age__b_studio2@portrait",
+  "design": "loved_bday_age",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/loved_bday_age__b_studio2-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-12-18"
+ },
+ {
+  "id": "loved_bday_age__b_studio2@story",
+  "design": "loved_bday_age",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/loved_bday_age__b_studio2-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-12-18"
+ },
+ {
+  "id": "loved_bday_age__b_studio3@story",
+  "design": "loved_bday_age",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/loved_bday_age__b_studio3-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-06-30"
+ },
+ {
+  "id": "loved_bday_split__b_studio1@portrait",
+  "design": "loved_bday_split",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/loved_bday_split__b_studio1-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-11-17"
+ },
+ {
+  "id": "loved_bday_split__g_studio1@portrait",
+  "design": "loved_bday_split",
+  "type": "GAMEDAY",
+  "format": "4:5",
+  "file": "img/ex/loved_bday_split__g_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926350: א.ס רמה\"ש ירק השדה vs עירוני אשקלון, 2026-11-24 (real fixture)"
+ },
+ {
+  "id": "loved_bday_split__p_studio1@portrait",
+  "design": "loved_bday_split",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_bday_split__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926327: א.ס. אשקלון/קרית גת vs הפועל שובל הר אדיר חיפה, 2026-11-10, 80-79 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_bigtype__b_studio1@portrait",
+  "design": "loved_bigtype",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/loved_bigtype__b_studio1-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-05-04"
+ },
+ {
+  "id": "loved_bw__v1@story",
+  "design": "loved_bw",
+  "type": "כריכה לסרטון",
+  "format": "9:16",
+  "file": "img/ex/loved_bw__v1-story.webp",
+  "real": false,
+  "note": "real game 1926305: הפועל שובל הר אדיר חיפה vs עירוני אשקלון, 2026-10-20, 94-77 (stats / roster / photos from the DB); title 'שלשה מהפינה' invented: 4/6 3PT that game, a corner three not verified"
+ },
+ {
+  "id": "loved_club_leaders__r_auto1@portrait",
+  "design": "loved_club_leaders",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_club_leaders__r_auto1-portrait.webp",
+  "real": true,
+  "note": "real game 1926327: א.ס. אשקלון/קרית גת vs הפועל שובל הר אדיר חיפה, 2026-11-10, 80-79 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_column_q__r_auto2@story",
+  "design": "loved_column_q",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/loved_column_q__r_auto2-story.webp",
+  "real": true,
+  "note": "real game 1926326: הפועל חבל מודיעין vs עירוני נהריה, 2026-11-10, 69-78 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_court_final__r_auto2@portrait",
+  "design": "loved_court_final",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_court_final__r_auto2-portrait.webp",
+  "real": true,
+  "note": "real game 1926305: הפועל שובל הר אדיר חיפה vs עירוני אשקלון, 2026-10-20, 94-77 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_court_final__r_auto2@story",
+  "design": "loved_court_final",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/loved_court_final__r_auto2-story.webp",
+  "real": true,
+  "note": "real game 1926305: הפועל שובל הר אדיר חיפה vs עירוני אשקלון, 2026-10-20, 94-77 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_fan__p_studio2@story",
+  "design": "loved_fan",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_fan__p_studio2-story.webp",
+  "real": true,
+  "note": "real game 1926316: הפועל חבל מודיעין vs א.ס. אשקלון/קרית גת, 2026-10-30, 79-75 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_five_board__board@story",
+  "design": "loved_five_board",
+  "type": "חמישייה פותחת",
+  "format": "9:16",
+  "file": "img/ex/loved_five_board__board-story.webp",
+  "real": true,
+  "note": "real game 1926346: הפועל מגדל העמק/יזרעאל vs מכבי קרית מוצקין, 2026-11-20, 90-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_five_hall__board@story",
+  "design": "loved_five_hall",
+  "type": "חמישייה פותחת",
+  "format": "9:16",
+  "file": "img/ex/loved_five_hall__board-story.webp",
+  "real": true,
+  "note": "real game 1926346: הפועל מגדל העמק/יזרעאל vs מכבי קרית מוצקין, 2026-11-20, 90-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_flash_mvp__p_studio1@portrait",
+  "design": "loved_flash_mvp",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_flash_mvp__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926311: מכבי מנדל פ\"ת vs א.ס רמה\"ש ירק השדה, 2026-10-23, 91-79 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_flash_mvp__p_studio1@story",
+  "design": "loved_flash_mvp",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_flash_mvp__p_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926311: מכבי מנדל פ\"ת vs א.ס רמה\"ש ירק השדה, 2026-10-23, 91-79 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_invert__p_studio1@portrait",
+  "design": "loved_invert",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_invert__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926343: הפועל שובל הר אדיר חיפה vs עירוני נהריה, 2026-11-18, 80-98 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_jersey_stats__p_action1@square",
+  "design": "loved_jersey_stats",
+  "type": "MVP",
+  "format": "1:1",
+  "file": "img/ex/loved_jersey_stats__p_action1-square.webp",
+  "real": true,
+  "note": "real game 1926329: אליצור יבנה vs מ.כ עוטף דרום, 2026-11-10, 81-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_jersey_stats__p_action1@story",
+  "design": "loved_jersey_stats",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_jersey_stats__p_action1-story.webp",
+  "real": true,
+  "note": "real game 1926329: אליצור יבנה vs מ.כ עוטף דרום, 2026-11-10, 81-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_keys__mcp@portrait",
+  "design": "loved_keys",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_keys__mcp-portrait.webp",
+  "real": true,
+  "note": "real game 1926326: הפועל חבל מודיעין vs עירוני נהריה, 2026-11-10, 69-78 (stats / roster / photos from the DB); mega case came through the MCP, re-drawn locally with the same game/type/account side"
+ },
+ {
+  "id": "loved_keys__p_action1@portrait",
+  "design": "loved_keys",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_keys__p_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926323: א.ס רמה\"ש ירק השדה vs מכבי קרית מוצקין, 2026-11-06, 90-83 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_leak_bday__b_studio3@portrait",
+  "design": "loved_leak_bday",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/loved_leak_bday__b_studio3-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-10-06"
+ },
+ {
+  "id": "loved_mono__r_action1@portrait",
+  "design": "loved_mono",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_mono__r_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926323: א.ס רמה\"ש ירק השדה vs מכבי קרית מוצקין, 2026-11-06, 90-83 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_one_colour__p_action1@story",
+  "design": "loved_one_colour",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_one_colour__p_action1-story.webp",
+  "real": true,
+  "note": "real game 1926326: הפועל חבל מודיעין vs עירוני נהריה, 2026-11-10, 69-78 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_paint__p_action1@story",
+  "design": "loved_paint",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_paint__p_action1-story.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_paint__p_studio2@portrait",
+  "design": "loved_paint",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_paint__p_studio2-portrait.webp",
+  "real": true,
+  "note": "real game 1926343: הפועל שובל הר אדיר חיפה vs עירוני נהריה, 2026-11-18, 80-98 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_paper_cutline__p_action2@portrait",
+  "design": "loved_paper_cutline",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_paper_cutline__p_action2-portrait.webp",
+  "real": true,
+  "note": "real game 1926312: הפועל מגדל העמק/יזרעאל vs מכבי רחובות, 2026-10-28, 71-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_paper_cutline__p_action2@story",
+  "design": "loved_paper_cutline",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_paper_cutline__p_action2-story.webp",
+  "real": true,
+  "note": "real game 1926312: הפועל מגדל העמק/יזרעאל vs מכבי רחובות, 2026-10-28, 71-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_planes_card__p_studio2@portrait",
+  "design": "loved_planes_card",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_planes_card__p_studio2-portrait.webp",
+  "real": true,
+  "note": "real game 1926320: עירוני נהריה vs מכבי עירוני weSure רעננה, 2026-11-03, 80-66 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_planes_card__p_studio2@story",
+  "design": "loved_planes_card",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_planes_card__p_studio2-story.webp",
+  "real": true,
+  "note": "real game 1926320: עירוני נהריה vs מכבי עירוני weSure רעננה, 2026-11-03, 80-66 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_poster3__p_studio1@portrait",
+  "design": "loved_poster3",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_poster3__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926299: אליצור יבנה vs הפועל שובל הר אדיר חיפה, 2026-10-16, 63-94 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_poster3__p_studio1@story",
+  "design": "loved_poster3",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_poster3__p_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926299: אליצור יבנה vs הפועל שובל הר אדיר חיפה, 2026-10-16, 63-94 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_poster__r_action1@portrait",
+  "design": "loved_poster",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_poster__r_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926311: מכבי מנדל פ\"ת vs א.ס רמה\"ש ירק השדה, 2026-10-23, 91-79 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_projection_final__backup1@portrait",
+  "design": "loved_projection_final",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_projection_final__backup1-portrait.webp",
+  "real": true,
+  "note": "real game 1926568: מכבי רחובות עומר vs עירוני מ.רוטשטיין נס ציונה, 2026-11-09, 78-76 (stats / roster / photos from the DB); no photo (youth game: logos only, no faces)"
+ },
+ {
+  "id": "loved_quote_split__q1@square",
+  "design": "loved_quote_split",
+  "type": "ציטוט",
+  "format": "1:1",
+  "file": "img/ex/loved_quote_split__q1-square.webp",
+  "real": false,
+  "note": "invented sample quote (written for the design review), not said by the player"
+ },
+ {
+  "id": "loved_quote_split__q3@story",
+  "design": "loved_quote_split",
+  "type": "ציטוט",
+  "format": "9:16",
+  "file": "img/ex/loved_quote_split__q3-story.webp",
+  "real": false,
+  "note": "invented sample quote (written for the design review), not said by the player"
+ },
+ {
+  "id": "loved_quote_split__q6@portrait",
+  "design": "loved_quote_split",
+  "type": "ציטוט",
+  "format": "4:5",
+  "file": "img/ex/loved_quote_split__q6-portrait.webp",
+  "real": false,
+  "note": "invented sample quote (written for the design review), not said by the player"
+ },
+ {
+  "id": "loved_rafters__ui@portrait",
+  "design": "loved_rafters",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_rafters__ui-portrait.webp",
+  "real": true,
+  "note": "real game 1926309: אליצור נתניה vs הפועל מגדל העמק/יזרעאל, 2026-10-23, 103-67 (stats / roster / photos from the DB); mega case came through the UI, re-drawn locally with the same game/type/account side"
+ },
+ {
+  "id": "loved_rafters_leaders__r_group1@square",
+  "design": "loved_rafters_leaders",
+  "type": "FINAL",
+  "format": "1:1",
+  "file": "img/ex/loved_rafters_leaders__r_group1-square.webp",
+  "real": true,
+  "note": "real game 1926320: עירוני נהריה vs מכבי עירוני weSure רעננה, 2026-11-03, 80-66 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_rafters_q__r_action1@portrait",
+  "design": "loved_rafters_q",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_rafters_q__r_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926315: עירוני אשקלון vs עירוני נהריה, 2026-10-30, 109-104 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_repeat__r_auto1@square",
+  "design": "loved_repeat",
+  "type": "FINAL",
+  "format": "1:1",
+  "file": "img/ex/loved_repeat__r_auto1-square.webp",
+  "real": true,
+  "note": "real game 1926320: עירוני נהריה vs מכבי עירוני weSure רעננה, 2026-11-03, 80-66 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_season_card__p_action1@story",
+  "design": "loved_season_card",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_season_card__p_action1-story.webp",
+  "real": true,
+  "note": "real game 1926326: הפועל חבל מודיעין vs עירוני נהריה, 2026-11-10, 69-78 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_season_card__p_studio1@square",
+  "design": "loved_season_card",
+  "type": "MVP",
+  "format": "1:1",
+  "file": "img/ex/loved_season_card__p_studio1-square.webp",
+  "real": true,
+  "note": "real game 1926329: אליצור יבנה vs מ.כ עוטף דרום, 2026-11-10, 81-88 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_smear__r_action1@portrait",
+  "design": "loved_smear",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_smear__r_action1-portrait.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_smear__r_action1@story",
+  "design": "loved_smear",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/loved_smear__r_action1-story.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_split__b_studio1c@portrait",
+  "design": "loved_split",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/loved_split__b_studio1c-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-06-22"
+ },
+ {
+  "id": "loved_split__mcp@portrait",
+  "design": "loved_split",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/loved_split__mcp-portrait.webp",
+  "real": true,
+  "note": "real game 1926320: עירוני נהריה vs מכבי עירוני weSure רעננה, 2026-11-03, 80-66 (stats / roster / photos from the DB); mega case came through the MCP, re-drawn locally with the same game/type/account side"
+ },
+ {
+  "id": "loved_stat_roof__s1@square",
+  "design": "loved_stat_roof",
+  "type": "סטטיסטיקה",
+  "format": "1:1",
+  "file": "img/ex/loved_stat_roof__s1-square.webp",
+  "real": true,
+  "note": "real player, real season stats (as of 30.11.2026)"
+ },
+ {
+  "id": "loved_strips__r_auto1@square",
+  "design": "loved_strips",
+  "type": "FINAL",
+  "format": "1:1",
+  "file": "img/ex/loved_strips__r_auto1-square.webp",
+  "real": true,
+  "note": "real game 1926315: עירוני אשקלון vs עירוני נהריה, 2026-10-30, 109-104 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_tifo__p_studio2@portrait",
+  "design": "loved_tifo",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_tifo__p_studio2-portrait.webp",
+  "real": true,
+  "note": "real game 1926320: עירוני נהריה vs מכבי עירוני weSure רעננה, 2026-11-03, 80-66 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_tv90__r_action1@story",
+  "design": "loved_tv90",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/loved_tv90__r_action1-story.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_twice__b_studio1@story",
+  "design": "loved_twice",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/loved_twice__b_studio1-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-01-30"
+ },
+ {
+  "id": "loved_welcome_glass__p_studio1@portrait",
+  "design": "loved_welcome_glass",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/loved_welcome_glass__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_welcome_glass__p_studio1@story",
+  "design": "loved_welcome_glass",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/loved_welcome_glass__p_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "loved_welcome_route__w_studio1@story",
+  "design": "loved_welcome_route",
+  "type": "WELCOME",
+  "format": "9:16",
+  "file": "img/ex/loved_welcome_route__w_studio1-story.webp",
+  "real": true,
+  "note": "real move: Hapoel Kfar Saba (2025/26) -> A.S. Ramat Hasharon (2026/27), player_career"
+ },
+ {
+  "id": "mvp_letters__p_cut3@portrait",
+  "design": "mvp_letters",
+  "type": "MVP",
+  "format": "4:5",
+  "file": "img/ex/mvp_letters__p_cut3-portrait.webp",
+  "real": true,
+  "note": "real game 1926305: הפועל שובל הר אדיר חיפה vs עירוני אשקלון, 2026-10-20, 94-77 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "mvp_letters__p_cut3@square",
+  "design": "mvp_letters",
+  "type": "MVP",
+  "format": "1:1",
+  "file": "img/ex/mvp_letters__p_cut3-square.webp",
+  "real": true,
+  "note": "real game 1926305: הפועל שובל הר אדיר חיפה vs עירוני אשקלון, 2026-10-20, 94-77 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "mvp_letters__p_cut3@story",
+  "design": "mvp_letters",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/mvp_letters__p_cut3-story.webp",
+  "real": true,
+  "note": "real game 1926305: הפועל שובל הר אדיר חיפה vs עירוני אשקלון, 2026-10-20, 94-77 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "mvp_letters__p_studio1@story",
+  "design": "mvp_letters",
+  "type": "MVP",
+  "format": "9:16",
+  "file": "img/ex/mvp_letters__p_studio1-story.webp",
+  "real": true,
+  "note": "real game 1926299: אליצור יבנה vs הפועל שובל הר אדיר חיפה, 2026-10-16, 63-94 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "photo_knockout__g_studio1@square",
+  "design": "photo_knockout",
+  "type": "GAMEDAY",
+  "format": "1:1",
+  "file": "img/ex/photo_knockout__g_studio1-square.webp",
+  "real": true,
+  "note": "real game 1926383: אליצור נתניה vs מכבי מנדל פ\"ת, 2026-12-22 (real fixture)"
+ },
+ {
+  "id": "photo_knockout__r_group1@portrait",
+  "design": "photo_knockout",
+  "type": "FINAL",
+  "format": "4:5",
+  "file": "img/ex/photo_knockout__r_group1-portrait.webp",
+  "real": true,
+  "note": "real game 1926308: א.ס. אשקלון/קרית גת vs מכבי עירוני weSure רעננה, 2026-10-23, 84-96 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "split_word__b_studio1@portrait",
+  "design": "split_word",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/split_word__b_studio1-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-10-14"
+ },
+ {
+  "id": "split_word__b_studio1@square",
+  "design": "split_word",
+  "type": "יום הולדת",
+  "format": "1:1",
+  "file": "img/ex/split_word__b_studio1-square.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-10-14"
+ },
+ {
+  "id": "split_word__b_studio1@story",
+  "design": "split_word",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/split_word__b_studio1-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2026-10-14"
+ },
+ {
+  "id": "team_stripes__b_studio1c@portrait",
+  "design": "team_stripes",
+  "type": "יום הולדת",
+  "format": "4:5",
+  "file": "img/ex/team_stripes__b_studio1c-portrait.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-01-08"
+ },
+ {
+  "id": "team_stripes__b_studio1c@square",
+  "design": "team_stripes",
+  "type": "יום הולדת",
+  "format": "1:1",
+  "file": "img/ex/team_stripes__b_studio1c-square.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-01-08"
+ },
+ {
+  "id": "team_stripes__b_studio1c@story",
+  "design": "team_stripes",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/team_stripes__b_studio1c-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-01-08"
+ },
+ {
+  "id": "team_stripes__mcp@story",
+  "design": "team_stripes",
+  "type": "FINAL",
+  "format": "9:16",
+  "file": "img/ex/team_stripes__mcp-story.webp",
+  "real": true,
+  "note": "real game 1926338: עירוני נהריה vs א.ס. אשקלון/קרית גת, 2026-11-14, 88-79 (stats / roster / photos from the DB); mega case came through the MCP, re-drawn locally with the same game/type/account side"
+ },
+ {
+  "id": "team_stripes__p_cut1@square",
+  "design": "team_stripes",
+  "type": "MVP",
+  "format": "1:1",
+  "file": "img/ex/team_stripes__p_cut1-square.webp",
+  "real": true,
+  "note": "real game 1926300: עירוני אשקלון vs א.ס. אשקלון/קרית גת, 2026-10-16, 88-68 (stats / roster / photos from the DB)"
+ },
+ {
+  "id": "vertical_word__b_studio1@story",
+  "design": "vertical_word",
+  "type": "יום הולדת",
+  "format": "9:16",
+  "file": "img/ex/vertical_word__b_studio1-story.webp",
+  "real": true,
+  "note": "real player + real birth date; drawn for his birthday 2027-06-02"
+ }
+]
