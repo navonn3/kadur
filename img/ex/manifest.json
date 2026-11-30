@@ -398,7 +398,7 @@
  {
   "id": "loved_keys__p_action1@portrait",
   "design": "loved_keys",
-  "type": "MVP",
+  "type": "SEASON",
   "format": "4:5",
   "file": "img/ex/loved_keys__p_action1-portrait.webp",
   "real": true,
@@ -470,7 +470,7 @@
  {
   "id": "loved_planes_card__p_studio2@portrait",
   "design": "loved_planes_card",
-  "type": "MVP",
+  "type": "SEASON",
   "format": "4:5",
   "file": "img/ex/loved_planes_card__p_studio2-portrait.webp",
   "real": true,
@@ -844,5 +844,320 @@
   "file": "img/ex/vertical_word__b_studio1-story.webp",
   "real": true,
   "note": "real player + real birth date; drawn for his birthday 2027-06-02"
+ },
+ {
+  "id": "loved_week_cloth__week_c77_1122@portrait",
+  "design": "loved_week_cloth",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/loved_week_cloth__week_c77_1122-portrait.webp",
+  "real": true,
+  "note": "real games of the הפועל באר שבע/ב\"ש club, week 2026-11-22 to 2026-11-28 (page 1 of 2; games 1937630, 1937631, 1936833, 1936904, 1936905, 2030885, 1936330, 1936503, 1937013) from the DB"
+ },
+ {
+  "id": "loved_week_tiles__week_c77_1129@portrait",
+  "design": "loved_week_tiles",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/loved_week_tiles__week_c77_1129-portrait.webp",
+  "real": true,
+  "note": "real games of the הפועל באר שבע/ב\"ש club, week 2026-11-29 to 2026-12-05 (page 1 of 3; games 1936953, 1936910, 1936908, 1936836, 1936339, 1936510) from the DB"
+ },
+ {
+  "id": "loved_week_court__week_c56_1129@portrait",
+  "design": "loved_week_court",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/loved_week_court__week_c56_1129-portrait.webp",
+  "real": true,
+  "note": "real games of the הפועל נס ציונה club, week 2026-11-29 to 2026-12-05 (page 1 of 2; games 2054757, 1926611, 2054856, 1936335, 1937019, 1992657, 1936231) from the DB"
+ },
+ {
+  "id": "loved_week_roof__week_c54_1129@portrait",
+  "design": "loved_week_roof",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/loved_week_roof__week_c54_1129-portrait.webp",
+  "real": true,
+  "note": "real games of the הפועל אסטרל אילת club, week 2026-11-29 to 2026-12-05 (page 1 of 2; games 1936907, 1936334, 1937545, 1937546, 1936710) from the DB"
+ },
+ {
+  "id": "schedule_text__week_c10_1129@portrait",
+  "design": "schedule_text",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/schedule_text__week_c10_1129-portrait.webp",
+  "real": true,
+  "note": "real games of the מכבי רחובות club, week 2026-11-29 to 2026-12-05 (page 1 of 2; games 2054759, 1937018, 1937019, 2055035, 1926358, 1937780, 2054652) from the DB"
+ },
+ {
+  "id": "loved_week_cloth__week_c80_1129@portrait",
+  "design": "loved_week_cloth",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/loved_week_cloth__week_c80_1129-portrait.webp",
+  "real": true,
+  "note": "real games of the הפועל נצר סרני אריק/ club, week 2026-11-29 to 2026-12-05 (page 1 of 2; games 1935991, 2054856, 2054947, 2055007, 2055009, 1935992) from the DB"
+ },
+ {
+  "id": "loved_week_court__week_c27_1122@portrait",
+  "design": "loved_week_court",
+  "type": "משחקי השבוע",
+  "format": "4:5",
+  "file": "img/ex/loved_week_court__week_c27_1122-portrait.webp",
+  "real": true,
+  "note": "real games of the הפועל ירושלים עזרא club, week 2026-11-22 to 2026-11-28 (page 1 of 1; games 1936904, 1936331, 1936501, 1936504, 1936708, 1937767, 1926591) from the DB"
+ },
+ {
+  "id": "loved_five_board__f1926352a@portrait",
+  "design": "loved_five_board",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_board__f1926352a-portrait.webp",
+  "real": true,
+  "note": "real starting five (away) of game 1926352: מכבי מנדל פ\"ת vs מכבי עירוני weSure רעננה, 2026-11-27, 104-107 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_five_board__f1926351h@portrait",
+  "design": "loved_five_board",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_board__f1926351h-portrait.webp",
+  "real": true,
+  "note": "real starting five (home) of game 1926351: אליצור נתניה vs הפועל שובל הר אדיר חיפה, 2026-11-24, 97-63 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_five_hall__f1926349a@portrait",
+  "design": "loved_five_hall",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_hall__f1926349a-portrait.webp",
+  "real": true,
+  "note": "real starting five (away) of game 1926349: אליצור שומרון vs הפועל מגדל העמק/יזרעאל, 2026-11-24, 80-94 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_five_hall__f1926343a@portrait",
+  "design": "loved_five_hall",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_hall__f1926343a-portrait.webp",
+  "real": true,
+  "note": "real starting five (away) of game 1926343: הפועל שובל הר אדיר חיפה vs עירוני נהריה, 2026-11-18, 80-98 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_five_hall__f1926336h@portrait",
+  "design": "loved_five_hall",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_hall__f1926336h-portrait.webp",
+  "real": true,
+  "note": "real starting five (home) of game 1926336: מכבי רחובות vs מכבי עירוני weSure רעננה, 2026-11-13, 67-81 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_five_board__f1926333h@portrait",
+  "design": "loved_five_board",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_board__f1926333h-portrait.webp",
+  "real": true,
+  "note": "real starting five (home) of game 1926333: א.ס רמה\"ש ירק השדה vs הפועל מגדל העמק/יזרעאל, 2026-11-14, 91-84 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_five_board__f1926346h@portrait",
+  "design": "loved_five_board",
+  "type": "חמישייה פותחת",
+  "format": "4:5",
+  "file": "img/ex/loved_five_board__f1926346h-portrait.webp",
+  "real": true,
+  "note": "real starting five (home) of game 1926346: הפועל מגדל העמק/יזרעאל vs מכבי קרית מוצקין, 2026-11-20, 90-88 (starters from the box score, all 18+)"
+ },
+ {
+  "id": "loved_welcome_route__w7136@portrait",
+  "design": "loved_welcome_route",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_welcome_route__w7136-portrait.webp",
+  "real": true,
+  "note": "real move: קורן משה, מכבי גיא נתן חיפה (2025/26) to עירוני אשקלון (2026/27), from player_career"
+ },
+ {
+  "id": "loved_welcome_glass__w7138@portrait",
+  "design": "loved_welcome_glass",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_welcome_glass__w7138-portrait.webp",
+  "real": true,
+  "note": "real move: ניב אבידן, הפועל חבל אילות / הפועל אסטרל אילת (2025/26) to אליצור שומרון (2026/27), from player_career"
+ },
+ {
+  "id": "loved_welcome_number__w7142@portrait",
+  "design": "loved_welcome_number",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_welcome_number__w7142-portrait.webp",
+  "real": true,
+  "note": "real move: עידו הראל, הפועל אסטרל אילת (2025/26) to אליצור יבנה (2026/27), from player_career"
+ },
+ {
+  "id": "loved_welcome_paper__w7149@portrait",
+  "design": "loved_welcome_paper",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_welcome_paper__w7149-portrait.webp",
+  "real": true,
+  "note": "real move: תומר פורת, הפועל אסטרל אילת (2025/26) to אליצור בריגה נתניה (2026/27), from player_career"
+ },
+ {
+  "id": "loved_welcome_diag__w7167@portrait",
+  "design": "loved_welcome_diag",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_welcome_diag__w7167-portrait.webp",
+  "real": true,
+  "note": "real move: שון דליד, עירוני ק.אונו שיקו / אליצור שומרון (2025/26) to הפועל חיפה (2026/27), from player_career"
+ },
+ {
+  "id": "loved_cone_welcome__w7172@portrait",
+  "design": "loved_cone_welcome",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_cone_welcome__w7172-portrait.webp",
+  "real": true,
+  "note": "real move: אלון דניאלי, א.ס. אשקלון/קרית גת / מכבי רוטשטיין אשדוד / ISR (2025/26) to א.ס רמה\"ש ירק השדה (2026/27), from player_career"
+ },
+ {
+  "id": "loved_id_tall__w7176@portrait",
+  "design": "loved_id_tall",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_id_tall__w7176-portrait.webp",
+  "real": true,
+  "note": "real move: אסף כהן, הפועל תל אביב אורי / אליצור שומרון (2025/26) to עירוני נהריה / אליצור שומרון (2026/27), from player_career"
+ },
+ {
+  "id": "loved_banner__w7189@portrait",
+  "design": "loved_banner",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_banner__w7189-portrait.webp",
+  "real": true,
+  "note": "real move: איתם כהן, מ.כ עוטף דרום (2025/26) to הפועל חבל מודיעין (2026/27), from player_career"
+ },
+ {
+  "id": "loved_split__w7191@portrait",
+  "design": "loved_split",
+  "type": "WELCOME",
+  "format": "4:5",
+  "file": "img/ex/loved_split__w7191-portrait.webp",
+  "real": true,
+  "note": "real move: אילון פולג, הפועל כפר סבא / הפועל חיפה / הפועל כפר סבא (2025/26) to מכבי עירוני weSure ר (2026/27), from player_career"
+ },
+ {
+  "id": "loved_stat_court__s1@portrait",
+  "design": "loved_stat_court",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_court__s1-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (form, team א.ס. אשקלון/קרית גת) computed from the DB box scores"
+ },
+ {
+  "id": "loved_stat_roof__s2@portrait",
+  "design": "loved_stat_roof",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_roof__s2-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (scoring, team א.ס. אשקלון/קרית גת) computed from the DB box scores"
+ },
+ {
+  "id": "loved_stat_court__s3@portrait",
+  "design": "loved_stat_court",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_court__s3-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (versus, team הפועל חבל מודיעין) computed from the DB box scores"
+ },
+ {
+  "id": "loved_stat_roof__s4@portrait",
+  "design": "loved_stat_roof",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_roof__s4-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (team_stats, team הפועל חבל מודיעין) computed from the DB box scores"
+ },
+ {
+  "id": "loved_stat_court__s5@portrait",
+  "design": "loved_stat_court",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_court__s5-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (standings, team א.ס רמה\"ש ירק השדה) computed from the DB box scores"
+ },
+ {
+  "id": "loved_stat_court__s7@portrait",
+  "design": "loved_stat_court",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_court__s7-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (team_ranks, team הפועל שובל הר אדיר חיפה) computed from the DB box scores"
+ },
+ {
+  "id": "loved_stat_roof__s8@portrait",
+  "design": "loved_stat_roof",
+  "type": "סטטיסטיקה",
+  "format": "4:5",
+  "file": "img/ex/loved_stat_roof__s8-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 numbers (quarters_avg, team עירוני אשקלון) computed from the DB box scores"
+ },
+ {
+  "id": "loved_season_card__p_action1@portrait",
+  "design": "loved_season_card",
+  "type": "SEASON",
+  "format": "4:5",
+  "file": "img/ex/loved_season_card__p_action1-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 season averages of סת' לידיי from the DB box scores (card drawn on game 1926326)"
+ },
+ {
+  "id": "loved_center_court__p_action1@portrait",
+  "design": "loved_center_court",
+  "type": "SEASON",
+  "format": "4:5",
+  "file": "img/ex/loved_center_court__p_action1-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 season averages of ירין חסון from the DB box scores (card drawn on game 1926315)"
+ },
+ {
+  "id": "loved_echo__p_studio1@portrait",
+  "design": "loved_echo",
+  "type": "SEASON",
+  "format": "4:5",
+  "file": "img/ex/loved_echo__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 season averages of קורן ז'ורנו from the DB box scores (card drawn on game 1926343)"
+ },
+ {
+  "id": "loved_digits__p_studio1@portrait",
+  "design": "loved_digits",
+  "type": "SEASON",
+  "format": "4:5",
+  "file": "img/ex/loved_digits__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 season averages of יובל שמר from the DB box scores (card drawn on game 1926317)"
+ },
+ {
+  "id": "loved_id_tall__p_studio1@portrait",
+  "design": "loved_id_tall",
+  "type": "SEASON",
+  "format": "4:5",
+  "file": "img/ex/loved_id_tall__p_studio1-portrait.webp",
+  "real": true,
+  "note": "real 2026/27 season averages of ג'סטין בלייק ג'ונסון from the DB box scores (card drawn on game 1926320)"
  }
 ]
